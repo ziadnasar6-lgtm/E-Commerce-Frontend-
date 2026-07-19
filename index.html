@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ShopZon - Your everything store">
+    <title>ShopZon | Online Shopping</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Main Header -->
+    <header class="main-header">
+        <div class="header-top">
+            <!-- Logo -->
+            <div class="header-logo nav-item">
+                <h2>ShopZon</h2>
+            </div>
+
+            <!-- Deliver To -->
+            <div class="header-location nav-item hide-mobile">
+                <span class="location-icon">📍</span>
+                <div class="location-text">
+                    <span class="text-top">Deliver to</span>
+                    <span class="text-bottom">Egypt</span>
+                </div>
+            </div>
+
+            <!-- Search Bar -->
+            <div class="header-search">
+                <select class="search-select hide-mobile">
+                    <option>All</option>
+                    <option>Electronics</option>
+                    <option>Fashion</option>
+                    <option>Home</option>
+                </select>
+                <input type="text" class="search-input" placeholder="Search ShopZon">
+                <button class="search-btn">🔍</button>
+            </div>
+
+            <!-- Language -->
+            <div class="header-language nav-item hide-mobile">
+                <span>EN 🌐</span>
+            </div>
+
+            <!-- Account -->
+            <div class="header-account nav-item">
+                <span class="text-top">Hello, sign in</span>
+                <span class="text-bottom">Account & Lists</span>
+            </div>
+
+            <!-- Orders -->
+            <div class="header-orders nav-item hide-mobile">
+                <span class="text-top">Returns</span>
+                <span class="text-bottom">& Orders</span>
+            </div>
+
+            <!-- Cart -->
+            <div class="header-cart nav-item" id="cart-btn">
+                <span class="cart-icon">🛒</span>
+                <span class="cart-count" id="cart-count">0</span>
+                <span class="cart-text text-bottom hide-mobile">Cart</span>
+            </div>
+        </div>
+
+        <!-- Secondary Nav -->
+        <div class="header-bottom">
+            <div class="nav-menu-btn">
+                <span>☰ All</span>
+            </div>
+            <nav class="secondary-nav-links">
+                <a href="#">Today's Deals</a>
+                <a href="#">Customer Service</a>
+                <a href="#">Registry</a>
+                <a href="#">Gift Cards</a>
+                <a href="#">Sell</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Hero Carousel -->
+        <div class="hero">
+            <div class="hero-slider">
+                <img src="assets/images/hero.png" alt="Hero Banner" class="hero-img active">
+            </div>
+            <div class="hero-gradient"></div>
+        </div>
+
+        <!-- Product Grids -->
+        <div class="product-container">
+            <!-- Categories Row -->
+            <div class="category-row">
+                <div class="category-card">
+                    <h3>Premium Audio</h3>
+                    <img src="assets/images/headphones.png" alt="Headphones">
+                    <a href="#">Shop now</a>
+                </div>
+                <div class="category-card">
+                    <h3>Smart Wearables</h3>
+                    <img src="assets/images/watch.png" alt="Smart Watch">
+                    <a href="#">See details</a>
+                </div>
+                <div class="category-card">
+                    <h3>Laptops & PCs</h3>
+                    <img src="assets/images/laptop.png" alt="Laptops">
+                    <a href="#">Upgrade now</a>
+                </div>
+                <div class="category-card">
+                    <h3>Sign in for your best experience</h3>
+                    <button class="btn btn-yellow sign-in-btn">Sign in securely</button>
+                </div>
+            </div>
+
+            <!-- Deals Section -->
+            <div class="deals-section">
+                <div class="section-header">
+                    <h2>Deals of the Day</h2>
+                    <a href="#">See all deals</a>
+                </div>
+                <div class="deals-grid">
+                    <!-- Deal 1 -->
+                    <div class="deal-card">
+                        <div class="deal-img">
+                            <img src="assets/images/headphones.png" alt="Sony Headphones">
+                        </div>
+                        <div class="deal-info">
+                            <div class="deal-badge">Up to 30% off</div>
+                            <h4 class="deal-title">Premium Noise Cancelling Headphones</h4>
+                            <div class="deal-rating">⭐⭐⭐⭐⭐ 4,512</div>
+                            <div class="deal-price">
+                                <span class="currency">$</span>
+                                <span class="whole">299</span>
+                                <span class="fraction">99</span>
+                            </div>
+                            <button class="btn btn-yellow add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <!-- Deal 2 -->
+                    <div class="deal-card">
+                        <div class="deal-img">
+                            <img src="assets/images/watch.png" alt="Smart Watch">
+                        </div>
+                        <div class="deal-info">
+                            <div class="deal-badge">Deal of the Day</div>
+                            <h4 class="deal-title">Health Tracking Smart Watch</h4>
+                            <div class="deal-rating">⭐⭐⭐⭐½ 8,124</div>
+                            <div class="deal-price">
+                                <span class="currency">$</span>
+                                <span class="whole">149</span>
+                                <span class="fraction">50</span>
+                            </div>
+                            <button class="btn btn-yellow add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <!-- Deal 3 -->
+                    <div class="deal-card">
+                        <div class="deal-img">
+                            <img src="assets/images/laptop.png" alt="Laptop">
+                        </div>
+                        <div class="deal-info">
+                            <div class="deal-badge">Limited Time Deal</div>
+                            <h4 class="deal-title">Ultra Thin Premium Laptop 15"</h4>
+                            <div class="deal-rating">⭐⭐⭐⭐ 2,109</div>
+                            <div class="deal-price">
+                                <span class="currency">$</span>
+                                <span class="whole">899</span>
+                                <span class="fraction">00</span>
+                            </div>
+                            <button class="btn btn-yellow add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="back-to-top" id="back-to-top">
+            Back to top
+        </div>
+        <div class="footer-links">
+            <div class="footer-col">
+                <h3>Get to Know Us</h3>
+                <ul>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">About ShopZon</a></li>
+                    <li><a href="#">Investor Relations</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Make Money with Us</h3>
+                <ul>
+                    <li><a href="#">Sell products</a></li>
+                    <li><a href="#">Sell on ShopZon Business</a></li>
+                    <li><a href="#">Become an Affiliate</a></li>
+                    <li><a href="#">Advertise Your Products</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>ShopZon Payment Products</h3>
+                <ul>
+                    <li><a href="#">ShopZon Business Card</a></li>
+                    <li><a href="#">Shop with Points</a></li>
+                    <li><a href="#">Reload Your Balance</a></li>
+                    <li><a href="#">ShopZon Currency Converter</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Let Us Help You</h3>
+                <ul>
+                    <li><a href="#">Your Account</a></li>
+                    <li><a href="#">Your Orders</a></li>
+                    <li><a href="#">Shipping Rates & Policies</a></li>
+                    <li><a href="#">Returns & Replacements</a></li>
+                    <li><a href="#">Help</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="footer-logo">
+                <h2>ShopZon</h2>
+            </div>
+            <div class="footer-settings">
+                <span>🌐 English</span>
+                <span>$ USD - U.S. Dollar</span>
+                <span>🇺🇸 United States</span>
+            </div>
+            <p class="copyright">&copy; 2026, ShopZon.com, Inc. or its affiliates</p>
+        </div>
+    </footer>
+
+    <!-- Main JS -->
+    <script src="script.js"></script>
+</body>
+</html>
